@@ -15,3 +15,14 @@ Humanóide Pequeno (Goblinóide)
 
 ---
 
+| **FOR** | **DES** | **CON** | **INT** | **SAB** | **CAR** |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| 8 (-1)  | 14 (+2) | 10 (+0) | 10 (+0) | 8 (-1)  | 8 (-1)  |
+
+---
+
+**Perícias:** Sorrateiro `+6`  
+**Sentidos:** Visão Noturna `18m`  
+**Percepção Passiva:** `9`  
+**Línguas:** Comum, Goblin  
+**Desafio:** `1/4` (50 XP)  
