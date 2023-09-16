@@ -1,8 +1,8 @@
 Humanóide Pequeno (Goblinóide)
 
-> **Maligno Neutro**
+> Maligno Neutro
 
-#
+---
 
 **Pontos de Vida**:
 `7` ou `2d4`
@@ -11,4 +11,7 @@ Humanóide Pequeno (Goblinóide)
 `15` (Armadura de Couro, Escudo)
 
 **Velocidade:**
-`9` Metros  
+`9` Metros
+
+---
+
