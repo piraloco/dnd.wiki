@@ -2,6 +2,51 @@
 
 Para este guia, escolheremos a classe Lutador, a raça Humano, e o antecedente Soldado.
 
+Esta é a Ficha de Personagem, será usada para este guia
+
+<img width=300 src=https://github.com/piraloco/dnd/assets/63376112/a83bc156-1c46-4825-bd3c-ebdc2e1af5b3>
+
+
+## Opções de Personagem
+
+
+<img width=600 src=https://github.com/piraloco/dnd/assets/63376112/31122e68-c439-4de3-97e4-c636d4a7e8df>
+
+&nbsp;
+
+**Classe e Nível:** A Classe, e o nível de seu Personagem (1 quando criado), para mais informações em classe visite a página Classes
+
+**Raça:** A raça de seu Personagem, existem várias raças em D&D, para este guia usaremos a raça Humana  
+
+**Antecedente:** O passado de seu Personagem, para mais informações visite a página de *Antecedentes*
+
+**Alinhamento:** 
+
+<img align=center width=300 src=https://github.com/piraloco/dnd/assets/63376112/e6be8368-1c9e-4e1f-a801-350240d42015>
+
+&nbsp;
+
+## Atributos
+
+
+<img width=100 align=right src=https://github.com/piraloco/dnd/assets/63376112/40fcac0b-e1b3-43d5-99c2-0b3e970436a1>
+
+
+Existem 6 Atributos diferentes em D&D: Força, Destreza, Constituição, Inteligência, Sabedoria, e Carisma.  
+Cada um servindo para habilidades e situações diferentes.
+
+### Calculando os Attributos
+
+Das 3 principais escolhas que determinam o seu Personagem, as únicas que afetam atributos são a Classe, e a Raça.
+
+#### Classe Lutador
+
+A classe Lutador não oferece nenhum bônus à Atributos no Nível Inicial, por isso, iremos pular ela.
+
+#### Raça Humano
+
+A raça Humano possui uma habilidade
+
 
 ## Classe
 
